@@ -1,0 +1,858 @@
+body{
+    background-color: lemonchiffon;
+}
+.foot{
+    background-color: black;
+    height: 400px;
+    width: 100%;
+    color: white;
+    display: flex;
+}
+.hero{
+    height: 500px;
+    width: 800px;
+    position: relative;
+    background-image: url(./images/food1.avif);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.main{
+    height: 500px;
+    width: 100%;
+    position: relative;
+    display: flex;
+}
+.content{
+    height: 500px;
+    width: 900px;
+    position: relative;
+    border-bottom-left-radius: 0px;
+    background-color: khaki;
+
+    
+}
+.logo{
+    height: 50px;
+    width: 500px;
+    margin-left: 170px;
+    margin-top: 100px;
+    text-align: center;
+    font-size: 46px;
+    font-weight: bolder;
+    color: #215E61;
+}
+.head1{
+    text-align: center;
+    margin-left: 100px;
+    font-size: 20px;
+    color: #4B1426;
+    font-weight: bold;
+}
+
+.head2{
+    text-align: center;
+    margin-left: 100px;
+    font-size: 20px;
+    font-size: 20px;
+    color: #4B1426;
+    font-weight: bold;
+}
+button{
+    background-color: #F9B637;
+    text-align: center;
+    font-weight: bolder;
+    font-size: 24px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 30px;
+    padding-right: 40px;
+    border-radius: 10px;
+    margin-left: 370px;
+    position: relative;
+    top: 20px;
+    color: #4C5C2D;
+    border: 3px solid #4C5C2D;
+}
+/* .options{
+    height: 100px;
+    width: 100%;
+    background-color: rgb(251, 244, 183);
+    display: flex;
+    justify-content: space-around;
+}
+.op1{
+  height: 400px;
+  width: 300px;
+   border: 3px solid brown;
+   border-radius: 20px;
+   background-color: rgba(235, 22, 22, 0.642);
+   position: relative;
+   top: 15px;
+   text-align: center;
+   padding-top: 10px;
+   box-sizing: border-box;
+   font-weight: bolder;
+   font-size: 32px;
+}
+.op2{
+  height: 400px;
+  width: 300px;
+   border: 2px solid blue;
+   position: relative;
+   top: 15px;
+   text-align: center;
+   padding-top: 10px;
+   box-sizing: border-box;
+   font-weight: bolder;
+   font-size: 32px;
+   border-radius: 20px;
+}
+.op3{
+  height: 400px;
+  width: 300px;
+   border: 2px solid blue;
+   position: relative;
+   top: 15px;
+   text-align: center;
+   padding-top: 10px;
+   box-sizing: border-box;
+   font-weight: bolder;
+   font-size: 32px;
+   border-radius: 20px;
+}
+.op4{
+  height: 400px;
+  width: 300px;
+   border: 2px solid blue;
+   position: relative;
+   top: 15px;
+   text-align: center;
+   padding-top: 10px;
+   box-sizing: border-box;
+   font-weight: bolder;
+   font-size: 32px;
+}
+.op5{
+  height: 400px;
+  width: 300px;
+   border: 2px solid blue;
+   position: relative;
+   top: 15px;
+   text-align: center;
+   padding-top: 10px;
+   box-sizing: border-box;
+   font-weight: bolder;
+   font-size: 32px;
+}
+.op6{
+  height: 400px;
+  width: 300px;
+   border: 2px solid blue;
+   position: relative;
+   top: 15px;
+   text-align: center;
+   padding-top: 10px;
+   box-sizing: border-box;
+   font-weight: bolder;
+   font-size: 32px;
+}
+.pic1{
+    height: 300px;
+    width: 300px;
+    border: 3px solid black;
+    position: relative;
+    background-image: url(./images/chaat.avif);
+    background-repeat: no-repeat;
+    background-size: contain;
+    
+}
+.pic2{
+    height: 300px;
+    width: 300px;
+    border: 3px solid black;
+    position: relative;
+    background-image: url(./images/snacks.avif);
+    background-repeat: no-repeat;
+    background-size: contain;
+    
+}
+.pic3{
+    height: 300px;
+    width: 300px;
+    border: 3px solid black;
+    position: relative;
+    background-image: url(./images/chaat.avif);
+    background-repeat: no-repeat;
+    background-size: contain;
+    
+}
+.pic4{
+    height: 300px;
+    width: 300px;
+    border: 3px solid black;
+    position: relative;
+    background-image: url(./images/chaat.avif);
+    background-repeat: no-repeat;
+    background-size: contain;
+    
+}
+.pic5{
+    height: 300px;
+    width: 300px;
+    border: 3px solid black;
+    position: relative;
+    background-image: url(./images/chaat.avif);
+    background-repeat: no-repeat;
+    background-size: contain;
+    
+}
+.pic6{
+    height: 300px;
+    width: 300px;
+    border: 3px solid black;
+    position: relative;
+    background-image: url(./images/chaat.avif);
+    background-repeat: no-repeat;
+    background-size: contain;
+    
+}
+.line{
+    height: 110px;
+    text-align: center;
+    box-sizing: border-box;
+    font-size: 48px;
+    padding-top: 30px;
+    font-style: italic;
+    font-weight: bold;
+} */
+
+.line{
+    height: 110px;
+    text-align: center;
+    box-sizing: border-box;
+    font-size: 48px;
+    padding-top: 30px;
+    font-style: italic;
+    font-weight: bold;
+    background-color: lemonchiffon;
+}
+.navbar{
+    background-color: lemonchiffon;
+    height: 70px;
+    width: 100%;
+    display: flex;
+    box-sizing: border-box;
+}
+.search-box{
+    height: 40px;
+    display: flex;
+    position: relative;
+    left: 200px;
+    font-style: italic;
+    top: 10px;
+    color: #FB6C00;
+    border: 3px solid #FB6C00;
+    
+
+}
+.sea{
+    height: 27px;
+    width: 30px;
+    border: 3px solid #FB6C00;
+    padding-top: 10px;
+    padding-left: 5px;
+}
+.nav-icon{
+    height:60px ;
+    font-size: 36px;
+    padding-top: 15px;
+    font-weight: bold;
+    margin-left: 20px;
+    color: #FB6C00;
+    font-family: "Germania One", system-ui;
+    text-transform: capitalize;
+}
+.language{
+    position: relative;
+    left: 480px;
+    top: 20px;
+    font-size: 22px;
+    color: #FB6C00;
+    
+}
+.shop{
+    height: 60px ;
+    position: relative;
+    left: 550px;
+    border: 2px solid black;
+    font-size: 18px;
+    text-align: center;
+    padding-top: 10px;
+    box-sizing: border-box;
+    color: #FB6C00;
+    border: 2px solid ;
+    border-radius: 10px;
+    font-size: 17px;
+    font-weight: bold;
+    padding-right: 5px;
+    padding-left: 4px;
+}
+.books{
+    height: 60px ;
+    width: ;
+    position: relative;
+    left: 590px;
+    text-align: center;
+    border: 2px solid black;
+    font-size: 18px;
+    padding-top: 20px;
+    box-sizing: border-box;
+    color: #FB6C00;
+    border: 2px solid ;
+    border-radius: 10px;
+    font-size: 17px;
+    font-weight: bold;
+    padding-right: 5px;
+    padding-left: 4px;
+}
+.shorts{
+    height: 60px ;
+
+    position: relative;
+    left: 510px;
+    text-align: center;
+    border: 2px solid black;
+    font-size: 18px;
+    padding-top: 20px;
+    box-sizing: border-box;
+    color: #FB6C00;
+    border: 2px solid ;
+    border-radius: 10px;
+    font-size: 17px;
+    font-weight: bold;
+    padding-right: 4px;
+    padding-left: 3px;
+}
+.abc{
+    color: #FB6C00;
+    border: 2px solid ;
+    border-radius: 10px;
+    font-size: 17px;
+    font-weight: bold;
+}
+.favourate{
+    font-size: 28px;
+    justify-self: right;
+    position: relative;
+    left: 600px;
+    top: 16px;
+}
+.search-box input::placeholder{
+    font-weight: 500;
+    font-style: italic;
+    color: #FB6C00;
+    letter-spacing: 1px;
+    width: 100%;
+    
+}
+button:hover{
+    font-size: 20px;
+}
+h2{
+    font-style: italic;
+    font-weight: bold;
+    font-size: 36px;
+    margin-left: 40px;
+}
+.social-icons{
+    margin-left: 90px;
+    font-size: 20px;
+    height: 50px;
+    width: 200px;
+    line-height: 2;
+     margin-top: 20px;
+     font-weight: bold;
+}
+.footer-box{
+    margin-left: 100px;
+    font-size: 18px;
+    height: 50px;
+    width: 200px;
+    line-height: 1.5;
+    margin-top: 70px;
+}
+.footer-bottom{
+    margin-left: 100px;
+    font-size: 18px;
+    height: 50px;
+    width: 200px;
+    line-height: 1.5;
+    margin-top: 90px;
+}
+a{
+    color: white;
+}
+::selection{
+    background-color: #FB6C00;
+}
+/* homepage */
+.hero-pic{
+    height: 400px;
+    width: 100%;
+    border: 2px solid black;
+    position: relative;
+    width: 100%;
+               /* Sets the height (e.g., 80% of the viewport height) */
+    overflow: hidden;         /* Prevents the video from spilling outside the box */
+    display: flex;
+    align-items: center;      /* Centers the text vertically */
+    justify-content: center;
+}
+.content1 {
+  font-size: 3rem;
+  font-weight: bold;
+  color: #ffffff;           /* Make text white to pop out against the video */
+  text-transform: capitalize;
+  margin-bottom: 15px;
+  width: 900px;
+}
+
+.content2 {
+  font-size: 1.2rem;
+  color: #f0f0f0;
+  line-height: 1.5;
+  width: 900px;
+}
+.hero-overlay {
+  position: relative;       /* Allows layering over the absolute video */
+  z-index: 2;               /* Brings text forward on top of the video layer */
+  text-align: center;
+  padding: 20px;
+  max-width: 800px;
+  /* Optional: Adds a dark tint behind text so it's easier to read over video */
+  background: rgba(0, 0, 0, 0.4); 
+  border-radius: 8px;
+}
+
+.hero-video {
+  position: absolute;       /* Removes video from normal layout flow */
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 400px;
+  object-fit: cover;        /* Scales video to cover the area without stretching distortion */
+  z-index: 1;               /* Places video on the bottom layer */
+  
+}
+/* cards */
+.cards{
+    
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 5px;
+    row-gap: 20px; 
+    padding-left: 30px;
+    padding-top: 20px;
+    column-gap: 2px;
+    background-color: lemonchiffon;
+    padding-bottom: 10px;
+}
+h3{
+    padding-top: 9px;
+    padding-left: 10px;
+}
+p{
+    padding-left: 10px;
+    
+}
+.view {
+    background-color: #FB6C00;
+    font-size: 16px;
+    color: #ffffff;
+    padding-left: 0px;
+    padding-right: 0px;
+    width: 150px;
+    border: 2px ;
+    margin-left: -90px;
+}
+.view recipe-btn{
+    background-color: #FB6C00;
+    font-size: 16px;
+    color: #ffffff;
+    padding-left: 0px;
+    padding-right: 0px;
+    width: 150px;
+    border: 2px ;
+    margin-left: -90px;
+}
+.card{
+    height: 460px;
+    width: 310px;
+    border: 2px solid black;
+    line-height: 1px;
+    text-transform: capitalize;
+}
+.card1-pic{
+    height: 300px;
+    width: 280px;
+    position: relative;
+    top: 10px;
+    left: 8px;
+    border: 2px solid lemonchiffon;
+    background-image: url(./images/pizza.webp);
+    background-size: cover;
+}
+.card{
+    height: 460px;
+    width: 300px;
+    border: 2px solid black;
+    line-height: 1px;
+    
+}
+.card11-pic{
+    height: 300px;
+    width: 280px;
+    position: relative;
+    top: 10px;
+    left: 8px;
+    border: 2px solid lemonchiffon;
+    background-image: url(./images/sweets.avif);
+    background-size: cover;
+}
+.card2-pic{
+    height: 300px;
+    width: 280px;
+    position: relative;
+    top: 10px;
+    left: 8px;
+    border: 2px solid lemonchiffon;
+    background-image: url(./images/sweets.avif);
+    background-size: cover;
+}
+.card3-pic{
+    height: 300px;
+    width: 280px;
+    position: relative;
+    top: 10px;
+    left: 8px;
+    border: 2px solid lemonchiffon;
+    background-image: url(./images/man.jpg);
+    background-size: cover;
+}
+.card4-pic{
+    height: 300px;
+    width: 280px;
+    position: relative;
+    top: 10px;
+    left: 8px;
+    border: 2px solid lemonchiffon;
+    background-image: url(./images/chole\ bh.webp);
+    background-size: cover;
+}
+.card5-pic{
+    height: 300px;
+    width: 280px;
+    position: relative;
+    top: 10px;
+    left: 8px;
+    border: 2px solid lemonchiffon;
+    background-image: url(./images/dosa.jpg);
+    background-size: cover;
+}
+.card6-pic{
+    height: 300px;
+    width: 280px;
+    position: relative;
+    top: 10px;
+    left: 8px;
+    border: 2px solid lemonchiffon;
+    background-image: url(./images/pasta.avif);
+    background-size: cover;
+}
+.card7-pic{
+    height: 300px;
+    width: 280px;
+    position: relative;
+    top: 10px;
+    left: 8px;
+    border: 2px solid lemonchiffon;
+    background-image: url(./images/n2.avif);
+    background-size: cover;
+    
+}
+.card8-pic{
+    height: 300px;
+    width: 280px;
+    position: relative;
+    top: 10px;
+    left: 8px;
+    border: 2px solid lemonchiffon;
+    background-image: url(./images/pulao.webp);
+    background-size: cover;
+}
+.card9-pic{
+    height: 300px;
+    width: 280px;
+    position: relative;
+    top: 10px;
+    left: 8px;
+    border: 2px solid lemonchiffon;
+    background-image: url(./images/chaat.avif);
+    background-size: cover;
+}
+.card10-pic{
+    height: 300px;
+    width: 280px;
+    position: relative;
+    top: 10px;
+    left: 8px;
+    border: 2px solid lemonchiffon;
+    background-image: url(./idli.webp);
+    background-size: cover;
+}
+/* .card11-pic{
+    height: 300px;
+    width: 280px;
+    position: relative;
+    top: 10px;
+    left: 8px;
+    border: 2px solid lemonchiffon;
+    background-image: url(./images/id.webp);
+    background-size: cover;
+} */
+.card13-pic{
+    height: 300px;
+    width: 280px;
+    position: relative;
+    top: 10px;
+    left: 8px;
+    border: 2px solid lemonchiffon;
+    background-image: url(./images/mix.avif);
+    background-size: cover;
+}
+
+.card12-pic{
+    height: 300px;
+    width: 280px;
+    position: relative;
+    top: 10px;
+    left: 8px;
+    border: 2px solid lemonchiffon;
+    background-image: url(./images/roll.jpg);
+    background-size: cover;
+}
+
+.card14-pic{
+    height: 300px;
+    width: 280px;
+    position: relative;
+    top: 10px;
+    left: 8px;
+    border: 2px solid lemonchiffon;
+    background-image: url(./images/rasgulle2.webp);
+    background-size: cover;
+}
+.card15-pic{
+    height: 300px;
+    width: 280px;
+    position: relative;
+    top: 10px;
+    left: 8px;
+    border: 2px solid lemonchiffon;
+    background-image: url(./images/tea1.jpg);
+    background-size: cover;
+}
+.card16-pic{
+    height: 300px;
+    width: 280px;
+    position: relative;
+    top: 10px;
+    left: 8px;
+    border: 2px solid lemonchiffon;
+    background-image: url(./images/c1.jpg);
+    background-size: cover;
+}
+.card17-pic{
+    height: 300px;
+    width: 280px;
+    position: relative;
+    top: 10px;
+    left: 8px;
+    border: 2px solid lemonchiffon;
+    background-image: url(./images/smooth.jpg);
+    background-size: cover;
+}
+.card18-pic{
+    height: 300px;
+    width: 280px;
+    position: relative;
+    top: 10px;
+    left: 8px;
+    border: 2px solid lemonchiffon;
+    background-image: url(./images/kach.jpg);
+    background-size: cover;
+}
+.card19-pic{
+    height: 300px;
+    width: 280px;
+    position: relative;
+    top: 10px;
+    left: 8px;
+    border: 2px solid lemonchiffon;
+    background-image: url(./images/samosa.avif);
+    background-size: cover;
+}
+.card20-pic{
+    height: 300px;
+    width: 280px;
+    position: relative;
+    top: 10px;
+    left: 8px;
+    border: 2px solid lemonchiffon;
+    background-image: url(./images/fudge\ cho.avif);
+    background-size: cover;
+}
+.card21-pic{
+    height: 300px;
+    width: 280px;
+    position: relative;
+    top: 10px;
+    left: 8px;
+    border: 2px solid lemonchiffon;
+    background-image: url(./images/panca.avif);
+    background-size: cover;
+}
+.card22-pic{
+    height: 300px;
+    width: 280px;
+    position: relative;
+    top: 10px;
+    left: 8px;
+    border: 2px solid lemonchiffon;
+    background-image: url(./images/sheer.jpg);
+    background-size: cover;
+}
+.card23-pic{
+    height: 300px;
+    width: 280px;
+    position: relative;
+    top: 10px;
+    left: 8px;
+    border: 2px solid lemonchiffon;
+    background-image: url(./images/rabdi.jpg);
+    background-size: cover;
+}
+.card24-pic{
+    height: 300px;
+    width: 280px;
+    position: relative;
+    top: 10px;
+    left: 8px;
+    border: 2px solid lemonchiffon;
+    background-image: url(./images/rasmalai.jpg);
+    background-size: cover;
+}
+.stars{
+    height: 20px;
+    margin-top: -9px;
+    margin-left: 180px;
+}
+.category {
+    width: 800px;
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 50px;
+    text-align: center;
+    margin-left: 260px;
+    margin-top: 15px;
+
+}
+
+.item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.circle {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    border: 2px solid #4C5C2D;
+    background-size: cover;
+    background-position: center;
+}
+
+.b {
+    background-image: url("./images/break.avif");
+}
+
+.br {
+    background-image: url("./images/brunchh.avif");
+}
+
+.l {
+    background-image: url("./images/lunch.avif");
+}
+
+.d {
+    background-image: url("./images/dinner.avif");
+}
+.s {
+    background-image: url("./images/n1.avif");
+}
+.c {
+    background-image: url("./images/chaat.avif");
+}
+
+.item p {
+    margin-top: 10px;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+/* Recipe Side Panel */
+
+.recipe-panel{
+    position: fixed;
+    top: 90px;
+    right: -420px;
+    width: 380px;
+    height: 80vh;
+    background: white;
+    box-shadow: -5px 0 20px rgba(0,0,0,.3);
+    padding:20px;
+    overflow-y:auto;
+    transition:.4s;
+    z-index:1000;
+    border-radius:15px 0 0 15px;
+}
+
+.recipe-panel.show{
+    right:0;
+}
+
+.recipe-panel h2{
+    margin:0;
+    color:#FB6C00;
+}
+
+.recipe-panel h3{
+    margin-top:20px;
+    color:#333;
+}
+
+.recipe-panel ul,
+.recipe-panel ol{
+    padding-left:20px;
+    line-height:1.8;
+}
+
+.close{
+    float:right;
+    font-size:30px;
+    cursor:pointer;
+    color:red;
+    font-weight:bold;
+}

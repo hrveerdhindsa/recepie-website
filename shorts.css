@@ -1,0 +1,82 @@
+body {
+    background: black;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    display: flex;
+    justify-content: center;   /* Center horizontally */
+    align-items: center;       /* Center vertically */
+    height: 100vh;
+}
+
+/* Main scrolling area */
+.shorts-container {
+    height: 90vh;
+    width: 380px;              /* Small width like YouTube Shorts */
+    overflow-y: scroll;
+    scroll-snap-type: y mandatory;
+}
+
+/* Hide scrollbar */
+.shorts-container::-webkit-scrollbar {
+    display: none;
+}
+
+/* Each video section */
+.short {
+    height: 100vh;
+    width: 100%;
+    position: relative;
+    scroll-snap-align: start;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Video */
+.short video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+/* Text overlay */
+.info {
+    position: absolute;
+    bottom: 30px;
+    left: 20px;
+    color: white;
+    text-shadow: 2px 2px 5px black;
+}
+
+.info h2 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.info p {
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+/* Buttons */
+.info button {
+    background: #FB6C00;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    margin-right: 10px;
+    border-radius: 20px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.info button:hover {
+    background: #e65c00;
+}
+
+
+
+body{
+    background-color: lemonchiffon;
+}

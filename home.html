@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>home</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Germania+One&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- navigation bar -->
+     <div class="navbar">
+    <div class="nav-icon">
+        <i class="fa-sharp fa-solid fa-utensils" style="color: #FB6C00;"></i>
+        Maa's Magic
+    </div>
+    <div class="search-box">
+          <input type="text" placeholder="What are you craving today ..........">
+          <div class="sea">
+             <i class="fa-solid fa-magnifying-glass" style="color: #FB6C00;"></i>
+            </div>
+    </div>
+    <div class="language">
+        <i class="fa-solid fa-language"></i>
+
+        <select class="abc">
+        <option>English</option>
+        <option>हिन्दी</option>
+        <option>ਪੰਜਾਬੀ</option>
+        </select>
+
+    </div>
+    
+
+    <div class="shorts">
+        <i class="fa-solid fa-video" style="color: #FB6C00;"></i>
+      quickBite
+    </div>
+    <div class="shop">
+        <i class="fa-solid fa-cart-shopping"></i>
+        Shop <br>Ingredients
+    </div>
+    <div class="books">
+        <i class="fa-solid fa-book-open"></i>
+      Books
+    </div>
+    
+    <div class="favourate">
+        <i class="fa-solid fa-heart" style="color: red;"></i>
+    </div>
+</div>
+<!-- moving vedio -->
+ <div class="hero-pic">
+  <!-- 1. Add the video  here -->
+  <video autoplay loop muted playsinline class="hero-video">
+    <!-- Replace "your-video.mp4" with your actual local file name -->
+    <source src="images\vedio.mp4" type="video/mp4">
+  </video>
+
+  <!-- 2. Wrap your text content together for easier layering -->
+  <div class="hero-overlay">
+    <div class="content1">taste the world from your kitchen</div>
+    <div class="content2">Browse a wide variety of recipes, cuisines, and meal ideas.<br> Explore hundreds of delicious recipes for every occasion.</div>
+  </div>
+</div>
+<!-- categories -->
+ <div class="category">
+    <div class="item">
+        <div class="circle b"></div>
+        <p>Breakfast</p>
+    </div>
+
+    <div class="item">
+        <div class="circle br"></div>
+        <p>Brunch</p>
+    </div>
+
+    <div class="item">
+        <div class="circle l"></div>
+        <p>Lunch</p>
+    </div>
+
+    <div class="item">
+        <div class="circle d"></div>
+        <p>Dinner</p>
+    </div>
+    <div class="item">
+        <div class="circle s"></div>
+        <p>Spicy</p>
+    </div>
+    <div class="item">
+        <div class="circle c"></div>
+        <p>Chaat</p>
+    </div>
+</div>
+
+
+<!-- cards -->
+        <div class="cards">
+
+            <div class="card">
+                <div class="card1-pic"> </div>
+                <h3>Margherita Pizza</h3>
+                <p> <i class="fa-regular fa-clock" style="color: black;"></i>Time: 30 mins</p>
+                <!-- stars -->
+                <div class="stars">
+                    <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+                    <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+                    <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+                    <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+                    <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+                    <button class="view recipe-btn">View Recipe</button>
+                </div>
+                
+            </div>
+
+            <!-- Card 2 -->
+<div class="card">
+    <div class="card2-pic"></div>
+    <h3>Gulab Jamun</h3>
+    <p><i class="fa-regular fa-clock" style="color: black;"></i> Time: 35 mins</p>
+    <div class="stars">
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <button class="view recipe-btn">View Recipe</button>
+    </div>
+</div>
+
+<!-- Card 3 -->
+<div class="card">
+    <div class="card3-pic"></div>
+    <h3>Manchurian</h3>
+    <p><i class="fa-regular fa-clock" style="color: black;"></i> Time: 30 mins</p>
+    <div class="stars">
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <button class="view recipe-btn">View Recipe</button>
+    </div>
+</div>
+
+<!-- Card 4 -->
+<div class="card">
+    <div class="card4-pic"></div>
+    <h3>Chole Bhature</h3>
+    <p><i class="fa-regular fa-clock" style="color: black;"></i> Time: 40 mins</p>
+    <div class="stars">
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <button class="view recipe-btn">View Recipe</button>
+    </div>
+</div>
+
+<!-- Card 5 -->
+<div class="card">
+    <div class="card5-pic"></div>
+    <h3>Masala Dosa</h3>
+    <p><i class="fa-regular fa-clock" style="color: black;"></i> Time: 30 mins</p>
+    <div class="stars">
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <button class="view recipe-btn">View Recipe</button>
+    </div>
+</div>
+
+<!-- Card 6 -->
+<div class="card">
+    <div class="card6-pic"></div>
+    <h3>red sauce pasta</h3>
+    <p><i class="fa-regular fa-clock" style="color: black;"></i> Time: 50 mins</p>
+    <div class="stars">
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <button class="view recipe-btn">View Recipe</button>
+    </div>
+</div>
+
+<!-- Card 7 -->
+<div class="card">
+    <div class="card7-pic"></div>
+    <h3>noodles</h3>
+    <p><i class="fa-regular fa-clock" style="color: black;"></i> Time: 35 mins</p>
+    <div class="stars">
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <button class="view recipe-btn">View Recipe</button>
+    </div>
+</div>
+
+<!-- Card 8 -->
+<div class="card">
+    <div class="card8-pic"></div>
+    <h3>Veg Pulao</h3>
+    <p><i class="fa-regular fa-clock" style="color: black;"></i> Time: 30 mins</p>
+    <div class="stars">
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <button class="view recipe-btn">View Recipe</button>
+    </div>
+</div>
+
+<!-- Card 9 -->
+<div class="card">
+    <div class="card9-pic"></div>
+    <h3>Papdi Chaat</h3>
+    <p><i class="fa-regular fa-clock" style="color: black;"></i> Time: 45 mins</p>
+    <div class="stars">
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <button class="view recipe-btn">View Recipe</button>
+    </div>
+</div>
+
+<!-- Card 10 -->
+<div class="card">
+    <div class="card10-pic"></div>
+    <h3>idli </h3>
+    <p><i class="fa-regular fa-clock" style="color: black;"></i> Time: 40 mins</p>
+    <div class="stars">
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <button class="view recipe-btn">View Recipe</button>
+    </div>
+</div>
+
+<!-- Card 11 -->
+<div class="card">
+    <div class="card11-pic"></div>
+    <h3>Aloo Tikki</h3>
+    <p><i class="fa-regular fa-clock" style="color: black;"></i> Time: 55 mins</p>
+    <div class="stars">
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <button class="view recipe-btn">View Recipe</button>
+    </div>
+</div>
+
+ <!-- Card 12 -->
+<div class="card">
+    <div class="card12-pic"></div>
+    <h3>Crispy Bread Rolls</h3>
+    <p><i class="fa-regular fa-clock" style="color: black;"></i> Time: 35 mins</p>
+    <div class="stars">
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <button class="view recipe-btn">View Recipe</button>
+    </div>
+</div>
+
+<!-- Card 13 -->
+<div class="card">
+    <div class="card13-pic"></div>
+    <h3>Mix Veg.</h3>
+    <p><i class="fa-regular fa-clock" style="color: black;"></i> Time: 30 mins</p>
+    <div class="stars">
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <button class="view recipe-btn">View Recipe</button>
+    </div>
+</div>
+
+<!-- Card 14 -->
+<div class="card">
+    <div class="card14-pic"></div>
+    <h3>Rasgulle</h3>
+    <p><i class="fa-regular fa-clock" style="color: black;"></i> Time: 40 mins</p>
+    <div class="stars">
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <button class="view recipe-btn">View Recipe</button>
+    </div>
+</div>
+
+<!-- Card 15 -->
+<div class="card">
+    <div class="card15-pic"></div>
+    <h3>Tea</h3>
+    <p><i class="fa-regular fa-clock" style="color: black;"></i> Time: 30 mins</p>
+    <div class="stars">
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <button class="view recipe-btn">View Recipe</button>
+    </div>
+</div>
+
+<!-- Card 16 -->
+<div class="card">
+    <div class="card16-pic"></div>
+    <h3>Coffee</h3>
+    <p><i class="fa-regular fa-clock" style="color: black;"></i> Time: 50 mins</p>
+    <div class="stars">
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <button class="view recipe-btn">View Recipe</button>
+    </div>
+</div>
+
+<!-- Card 17 -->
+<div class="card">
+    <div class="card17-pic"></div>
+    <h3>smoothies</h3>
+    <p><i class="fa-regular fa-clock" style="color: black;"></i> Time: 35 mins</p>
+    <div class="stars">
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <button class="view recipe-btn">View Recipe</button>
+    </div>
+</div>
+
+<!-- Card 18 -->
+<div class="card">
+    <div class="card18-pic"></div>
+    <h3>Kachori</h3>
+    <p><i class="fa-regular fa-clock" style="color: black;"></i> Time: 30 mins</p>
+    <div class="stars">
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <button class="view recipe-btn">View Recipe</button>
+    </div>
+</div>
+
+<!-- Card 19 -->
+<div class="card">
+    <div class="card19-pic"></div>
+    <h3>Samosa</h3>
+    <p><i class="fa-regular fa-clock" style="color: black;"></i> Time: 45 mins</p>
+    <div class="stars">
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <button class="view recipe-btn">View Recipe</button>
+    </div>
+</div>
+
+<!-- Card 20 -->
+<div class="card">
+    <div class="card20-pic"></div>
+    <h3>chocholate fudge </h3>
+    <p><i class="fa-regular fa-clock" style="color: black;"></i> Time: 40 mins</p>
+    <div class="stars">
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <button class="view recipe-btn">View Recipe</button>
+    </div>
+</div>
+
+<!-- Card 21 -->
+<div class="card">
+    <div class="card21-pic"></div>
+    <h3>pancake</h3>
+    <p><i class="fa-regular fa-clock" style="color: black;"></i> Time: 55 mins</p>
+    <div class="stars">
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <button class="view recipe-btn">View Recipe</button>
+    </div>
+</div>
+
+<!-- Card 22 -->
+<div class="card">
+    <div class="card22-pic"></div>
+    <h3>Sheer Khurma</h3>
+    <p><i class="fa-regular fa-clock" style="color: black;"></i> Time: 55 mins</p>
+    <div class="stars">
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <button class="view recipe-btn">View Recipe</button>
+    </div>
+</div>
+
+<!-- Card 23 -->
+<div class="card">
+    <div class="card23-pic"></div>
+    <h3>Rabdi</h3>
+    <p><i class="fa-regular fa-clock" style="color: black;"></i> Time: 55 mins</p>
+    <div class="stars">
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <button class="view recipe-btn">View Recipe</button>
+    </div>
+</div>
+<!-- Card 24 -->
+<div class="card">
+    <div class="card24-pic"></div>
+    <h3>Rasmalai</h3>
+    <p><i class="fa-regular fa-clock" style="color: black;"></i> Time: 55 mins</p>
+    <div class="stars">
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <i class="fa-regular fa-star" style="color: goldenrod;"></i>
+        <button class="view recipe-btn">View Recipe</button>
+    </div>
+</div>
+        </div>
+
+<!-- footer -->
+ <footer class="foot">
+<!-- Brand -->
+        <div class="footer-box">
+
+            <div class="social-icons">social media links<br>
+                <i class="fa-brands fa-facebook"></i>
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-youtube"></i>
+                <i class="fa-brands fa-pinterest"></i>
+            </div>
+        </div>
+
+
+        <!-- Quick Links -->
+        <div class="footer-box">
+            <h3>Explore</h3>
+            <a href="#">Home</a><br>
+            <a href="#">Recipes</a><br>
+            <a href="#">QuickBite</a><br>
+            <a href="#">Books</a><br>
+            <a href="#">Shop Ingredients</a>
+        </div>
+
+
+        <!-- Categories -->
+        <div class="footer-box">
+            <h3>Categories</h3>
+            <a href="#">Breakfast</a><br>
+            <a href="#">Snacks</a><br>
+            <a href="#">Main Course</a><br>
+            <a href="#">Desserts</a><br>
+            <a href="#">Healthy Food</a>
+        </div>
+
+
+        <!-- Newsletter -->
+        <div class="footer-box">
+            <h3>Stay Updated</h3>
+            <p>Get new recipes directly in your inbox.</p>
+
+            <div class="email-box">
+                <input type="email" placeholder="Your email">
+
+            </div>
+        </div>
+
+    </div>
+
+
+    <div class="footer-bottom">
+        © 2026 Maa's Magic | Made with ❤️ for food lovers
+    </div>
+
+</footer>
+
+
+</div>
+<script src="script.js"></script>
+<!-- Recipe Side Panel -->
+<div id="recipeModal" class="recipe-panel">
+
+    <span class="close">&times;</span>
+
+    <h2 id="recipeTitle">Recipe</h2>
+
+    <h3>Ingredients</h3>
+    <ul id="ingredients"></ul>
+
+    <h3>Steps</h3>
+    <ol id="steps"></ol>
+
+</div>
+
+
+</body>
+</html>
